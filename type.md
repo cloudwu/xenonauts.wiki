@@ -12,3 +12,6 @@
 * Alien Technology 外星科技
 * Alien Weapons 外星武器
 * Alien Units 外星部队
+
+* Chinook 支奴干（一种双桨直升机）
+* Sidewinder 响尾蛇（一种轻型空对空导弹）
