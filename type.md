@@ -8,7 +8,7 @@
 * Xenonaut Vehicles Xenonaut 机车
 * Xenonaut Vehicle Weapons Xenonaut 车载武器
 * Xenonaut Aircraft Weapons Xenonaut 机载武器
-* Extraterrestrials 天外来客
+* Extraterrestrials 天外来客 (注：这个译词只用于类型标题，正文中可根据上下文翻译成外星人、外星生物等）
 * Alien Technology 外星科技
 * Alien Weapons 外星武器
 * Alien Units 外星部队
