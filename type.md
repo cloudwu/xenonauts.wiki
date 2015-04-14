@@ -15,3 +15,4 @@
 * Chinook 支努干（双桨直升机）
 * Sidewinder 响尾蛇（轻型空对空导弹）
 * X-37 Corsair X-37 海盗（截击机）
+* F-17 Condor F-17 神鹰（截击机）
