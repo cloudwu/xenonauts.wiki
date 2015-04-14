@@ -11,7 +11,8 @@
 * Extraterrestrials 天外来客 (注：这个译词只用于类型标题，正文中可根据上下文翻译成外星人、外星生物等）
 * Alien Technology 外星科技
 * Alien Weapons 外星武器
-* Alien Units 外星部队
+* Alien Units 外星部队   
+
 * Chinook 支努干（双桨直升机）
 * Sidewinder 响尾蛇（轻型空对空导弹）
 * X-37 Corsair X-37 海盗（截击机）
