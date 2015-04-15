@@ -18,7 +18,8 @@
 * F-17 Condor F-17 神鹰（截击机）
 * F-16 Fighting Falcon F-16 战隼（截击机）
 * F-4 Phantoms F-4 鬼怪（截击机）
-* MIG-31 Foxtrot MIG-31 捕狐犬（截击机）
+* MIG-31 Foxhound MIG-31 捕狐犬（截击机）
+* MIG-32 Foxtrot MIG-32 （截击机）
 * X-120 Fury X-120 狂怒（截击机）
 
 * variable-sweep wing 可变后掠翼
