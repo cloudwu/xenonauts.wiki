@@ -24,3 +24,4 @@
 * variable-sweep wing 可变后掠翼
 * Singularity Core 奇点核芯（能源）
 * Singularity Torpedo 奇点鱼雷（导弹）
+* Heavy Avalanche Torpedo 雪崩重型鱼雷
