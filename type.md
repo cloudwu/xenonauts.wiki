@@ -28,3 +28,6 @@
 * Alien Units 外星部队
 * UFOs UFO 舰队
 	* Chinook 支努干（双桨直升机）
+* Singularity 奇点
+        * Singularity Cannon 奇点炮
+        * Singularity Core 奇核
