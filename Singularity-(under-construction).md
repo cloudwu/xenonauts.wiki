@@ -1,3 +1,0 @@
-Singularity Cannon.
-
-Singularity Core.
